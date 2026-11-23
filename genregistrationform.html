@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        /* General Reset and Aesthetic Background */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Aesthetic soft gradient background */
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            background-attachment: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            margin: 0;
+            min-height: 100vh;
+        }
+
+        /* Form Container with subtle glass effect */
+        .container {
+            background-color: rgba(255, 255, 255, 0.95); /* Slight transparency */
+            padding: 35px 30px;
+            border-radius: 12px; /* Softer rounded corners */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Deeper, softer shadow */
+            width: 100%;
+            max-width: 650px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 25px;
+            margin-top: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        /* Form Element Spacing */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #555;
+            font-size: 14px;
+        }
+
+        /* Input Fields Styling */
+        .form-group input[type="text"],
+        .form-group input[type="tel"],
+        .form-group input[type="email"],
+        .form-group input[type="date"],
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            background-color: #fafafa;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #a8edea;
+            background-color: #ffffff;
+            box-shadow: 0 0 8px rgba(168, 237, 234, 0.6);
+            outline: none;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            height: 80px;
+        }
+
+        /* Radio Buttons (Gender) */
+        .gender-group {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            padding: 8px 0;
+        }
+
+        .gender-group label {
+            font-weight: normal;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #555;
+            cursor: pointer;
+        }
+
+        /* Submit Button Styling */
+        .btn-submit {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 14px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-top: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(118, 75, 162, 0.4);
+        }
+
+        /* Grid Layout for Desktop view */
+        @media (min-width: 600px) {
+            .row {
+                display: flex;
+                gap: 20px;
+            }
+            .row .form-group {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Registration</h2>
+
+    <form action="#" method="POST">
+
+        <!-- Row 1: Name & Mobile -->
+        <div class="row">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+            </div>
+            <div class="form-group">
+                <label for="mobile">Mobile No.</label>
+                <input type="tel" id="mobile" name="mobile" required placeholder="Enter 10-digit number" pattern="[0-9]{10}">
+            </div>
+        </div>
+
+        <!-- Row 2: Email & DOB -->
+        <div class="row">
+            <div class="form-group">
+                <label for="email">Email ID</label>
+                <input type="email" id="email" name="email" required placeholder="Enter your email">
+            </div>
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+        </div>
+
+        <!-- Row 3: Parents' Names -->
+        <div class="row">
+            <div class="form-group">
+                <label for="fname">Father's Name</label>
+                <input type="text" id="fname" name="fname" required placeholder="Enter father's name">
+            </div>
+            <div class="form-group">
+                <label for="mname">Mother's Name</label>
+                <input type="text" id="mname" name="mname" required placeholder="Enter mother's name">
+            </div>
+        </div>
+
+        <!-- Gender -->
+        <div class="form-group">
+            <label>Gender</label>
+            <div class="gender-group">
+                <label><input type="radio" name="gender" value="male" required> Male</label>
+                <label><input type="radio" name="gender" value="female" required> Female</label>
+                <label><input type="radio" name="gender" value="other" required> Other</label>
+            </div>
+        </div>
+
+        <!-- Row 4: Course & Branch -->
+        <div class="row">
+            <div class="form-group">
+                <label for="course">Select Course</label>
+                <select id="course" name="course" required>
+                    <option value="" disabled selected>-- Select Course --</option>
+                    <option value="btech">B.Tech</option>
+                    <option value="bsc">B.Sc</option>
+                    <option value="bba">BBA</option>
+                    <option value="bca">BCA</option>
+                    <option value="bcom">B.Com</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="branch">Select Branch</label>
+                <select id="branch" name="branch" required>
+                    <option value="" disabled selected>-- Select Branch --</option>
+                    <option value="cs">Computer Science</option>
+                    <option value="it">Information Technology</option>
+                    <option value="me">Mechanical Engineering</option>
+                    <option value="ee">Electrical Engineering</option>
+                    <option value="ce">Civil Engineering</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Address -->
+        <div class="form-group">
+            <label for="address">Address</label>
+            <textarea id="address" name="address" required placeholder="Enter your full address"></textarea>
+        </div>
+
+        <!-- Submit/Save Button -->
+        <button type="submit" class="btn-submit">Save</button>
+
+    </form>
+</div>
+
+</body>
+</html>

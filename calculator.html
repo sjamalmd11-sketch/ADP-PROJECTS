@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Webpage Calculator</title>
+</head>
+<body>
+    <center><h1>JAVASCRIPT PROGRAM(Addition)</h1></center>
+    <center><p>Value 1: <input type="number" id="number1"></p></center>
+    <center><p>Value 2: <input type="number" id="number2"></p></center>
+    <center><button type="button" onclick="calculateSum()">Calculate Sum</button></center>
+    <center><p>Sum is: <span id="Sum"></span></p></center>
+    <script>
+    function calculateSum() {
+      var x = document.getElementById("number1").value;
+      var y = document.getElementById("number2").value;
+      var z = Number(x) + Number(y);
+      console.log(z);
+      document.getElementById("Sum").innerHTML = z;
+    }
+    </script>
+</body>
+<body>
+    <center><h1>JAVASCRIPT PROGRAM(Subtraction)</h1></center>
+    <center><p>Value 1: <input type="number" id="number1"></p></center>
+    <center><p>Value 2: <input type="number" id="number2"></p></center>
+    <center><button type="button" onclick="calculateSum()">Calculate Sum</button></center>
+    <center><p>Sum is: <span id="Sum"></span></p></center>
+    <script>
+    function calculateSum() {
+      var x = document.getElementById("number1").value;
+      var y = document.getElementById("number2").value;
+      var z = Number(x) - Number(y);
+      console.log(z);
+      document.getElementById("Sum").innerHTML = z;
+    }
+    </script>
+</body>
+<body>
+    <center><h1>JAVASCRIPT PROGRAM(Multiplication)</h1></center>
+    <center><p>Value 1: <input type="number" id="number1"></p></center>
+    <center><p>Value 2: <input type="number" id="number2"></p></center>
+    <center><button type="button" onclick="calculateSum()">Calculate Sum</button></center>
+    <center><p>Sum is: <span id="Sum"></span></p></center>
+    <script>
+    function calculateSum() {
+      var x = document.getElementById("number1").value;
+      var y = document.getElementById("number2").value;
+      var z = Number(x) * Number(y);
+      console.log(z);
+      document.getElementById("Sum").innerHTML = z;
+    }
+    </script>
+</body>
+<body>
+    <center><h1>JAVASCRIPT PROGRAM(Division)</h1></center>
+    <center><p>Value 1: <input type="number" id="number1"></p></center>
+    <center><p>Value 2: <input type="number" id="number2"></p></center>
+    <center><button type="button" onclick="calculateSum()">Calculate Sum</button></center>
+    <center><p>Sum is: <span id="Sum"></span></p></center>
+    <script>
+    function calculateSum() {
+      var x = document.getElementById("number1").value;
+      var y = document.getElementById("number2").value;
+      var z = Number(x) / Number(y);
+      console.log(z);
+      document.getElementById("Sum").innerHTML = z;
+    }
+    </script>
+</body>
+</html>

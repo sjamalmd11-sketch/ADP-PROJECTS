@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Colorful Website</title>
+
+    <style>
+        /* Basic settings */
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        /* Main grid layout */
+        .grid-container {
+            display: grid;
+            grid-template-areas:
+                "header header"
+                "nav nav"
+                "image image"
+                "content sidebar"
+                "footer footer";
+
+            grid-template-columns: 2fr 1fr;
+            gap: 12px;
+            padding: 12px;
+            min-height: 100vh;
+
+            background: #eef2ff;
+        }
+
+        /* Header */
+        .header {
+            grid-area: header;
+            background: #4338ca;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        /* Navigation */
+        .nav {
+            grid-area: nav;
+            background: #0891b2;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        /* Image section */
+        .image-section {
+            grid-area: image;
+        }
+
+        .image-section img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px;
+        }
+
+        /* Main content */
+        .content {
+            grid-area: content;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            grid-area: sidebar;
+            background: #c7f9e9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        /* Footer */
+        .footer {
+            grid-area: footer;
+            background: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        /* Mobile layout */
+        @media (max-width: 600px) {
+            .grid-container {
+                grid-template-areas:
+                    "header"
+                    "nav"
+                    "image"
+                    "content"
+                    "sidebar"
+                    "footer";
+
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="grid-container">
+
+        <header class="header">
+            My Colorful Website
+        </header>
+
+        <nav class="nav">
+            Home | About | Gallery | Contact
+        </nav>
+
+        <section class="image-section">
+            <img src="https://picsum.photos/800/400" alt="Sample Image">
+        </section>
+
+        <main class="content">
+            <h2>Welcome!</h2>
+            <p>
+                This webpage uses <strong>CSS Grid</strong> to create a
+                responsive layout. Resize the screen to see the magic!
+            </p>
+        </main>
+
+        <aside class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Extra links or info can go here.</p>
+        </aside>
+
+        <footer class="footer">
+            &copy; 2026 My Website
+        </footer>
+
+    </div>
+
+</body>
+</html>

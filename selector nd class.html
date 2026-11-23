@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        /* ID Selector: Starts with # */
+        /* Targets ONLY the single element with id="main-header" */
+        #main-header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+        }
+
+        /* Class Selector: Starts with . */
+        /* Targets ANY element with class="highlight-text" */
+        .highlight-text {
+            color: orange;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Using the ID (only used once) -->
+    <h1 id="main-header">Welcome to My Website</h1>
+
+    <!-- Using the Class (used multiple times) -->
+    <p>This is a normal paragraph, but <span class="highlight-text">this text is highlighted</span>.</p>
+
+    <p>Here is another paragraph that also uses the <span class="highlight-text">highlight class</span>.</p>
+
+    <!-- You can even use both on the same element if you want! -->
+    <div id="special-box" class="highlight-text">
+        This box has its own unique ID, but shares the highlight class.
+    </div>
+
+</body>
+</html>

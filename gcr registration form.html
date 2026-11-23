@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body, html {
+            margin: 0;
+            font-family: "Roboto", sans-serif;
+            background: lavenderblush;
+        }
+
+        /* Main panel with red sides */
+        .main-panel {
+            width: 100%;
+            max-width: 550px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: 22% 56% 22%;
+            background: orangered;
+            border-radius: 4px;
+        }
+
+        .side {
+            background: orangered;
+        }
+
+        /* White area containing the form */
+        .form-content {
+            background: white;
+            min-width: 0;
+            padding: 8px 5px 0;
+        }
+
+        h1 {
+            font-size: 22px;
+            text-align: center;
+            margin: 0 0 14px;
+        }
+
+        .row {
+            display: flex;
+        }
+
+        .form-group {
+            margin-top: 15px;
+            padding: 5px;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            min-width: 0;
+        }
+
+        label {
+            font-size: 12px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 5px;
+            border: 1px solid #888;
+            border-radius: 4px;
+            font-size: 12px;
+            margin-top: 4px;
+        }
+
+        input, select {
+            height: 30px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: 13px;
+            height: 13px;
+            margin: 0 3px;
+            padding: 0;
+            vertical-align: middle;
+        }
+
+        .options {
+            font-size: 11px;
+            margin-top: 5px;
+            white-space: nowrap;
+        }
+
+        textarea {
+            height: 75px;
+            resize: vertical;
+        }
+
+        .submit-row {
+            padding: 0 5px;
+        }
+
+        button {
+            border: none;
+            width: 100%;
+            height: 35px;
+            font-size: 12px;
+            cursor: pointer;
+            margin-top: 25px;
+            margin-bottom: 5px;
+            border-radius: 4px;
+            background: orangered;
+            color: white;
+        }
+
+        /* Mobile layout */
+        @media screen and (max-width: 600px) {
+            .main-panel {
+                max-width: calc(100% - 20px);
+                margin: 20px auto;
+                grid-template-columns: 0 minmax(0, 1fr) 0;
+            }
+
+            .row {
+                flex-wrap: wrap;
+            }
+
+            h1 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="main-panel">
+
+    <div class="side"></div>
+
+    <div class="form-content">
+
+        <h1>Student Registration Form</h1>
+
+        <form>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="student">Student Name</label>
+                    <input type="text" id="student" name="student">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="mobile">Mobile No.</label>
+                    <input type="tel" id="mobile" name="mobile">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Id</label>
+                    <input type="email" id="email" name="email">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="father">Father Name</label>
+                    <input type="text" id="father" name="father">
+                </div>
+
+                <div class="form-group">
+                    <label for="mother">Mother Name</label>
+                    <input type="text" id="mother" name="mother">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="course">Select Course</label>
+                    <select id="course" name="course">
+                        <option value="">Select...</option>
+                        <option>HTML</option>
+                        <option>CSS</option>
+                        <option>Java</option>
+                        <option>PYTHON</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date Of Birth</label>
+                    <input type="date" id="dob" name="dob">
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label>Gender</label>
+                    <div class="options">
+                        <input type="radio" name="gender" value="Male">
+                        Male
+                        <input type="radio" name="gender" value="Female">
+                        Female
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label>Select Branch</label>
+                    <div class="options">
+                        <input type="checkbox" name="branch" value="CSE">CSE
+                        <input type="checkbox" name="branch" value="IT">IT
+                        <input type="checkbox" name="branch" value="ECE">ECE
+                        <input type="checkbox" name="branch" value="Civil">Civil
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address"></textarea>
+                </div>
+            </div>
+
+            <div class="submit-row">
+                <button type="submit">Submit</button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <div class="side"></div>
+
+</div>
+
+</body>
+</html>
